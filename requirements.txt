@@ -1,0 +1,9 @@
+pydantic>=2.6          # schema validation at every boundary
+instructor>=1.0        # structured LLM output (generator + judge)
+openai>=1.0            # OpenAI-compatible client (drives local Ollama generator)
+anthropic>=0.39        # Claude Haiku judge
+matplotlib>=3.8        # visualizations
+seaborn>=0.13          # heatmap + agreement charts
+pandas>=2.0            # aggregation
+python-dotenv>=1.0     # .env loading
+pytest>=8.0            # tests

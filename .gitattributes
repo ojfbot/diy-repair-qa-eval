@@ -1,0 +1,4 @@
+# dataset + result artifacts: don't skew GitHub language stats, keep as plain text (small enough for git, no LFS)
+*.jsonl linguist-generated=true
+*.json  linguist-generated=true
+docs/model-comparison/** linguist-generated=true

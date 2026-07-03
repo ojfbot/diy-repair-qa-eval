@@ -1,0 +1,70 @@
+{
+  "qwen2.5:14b (local)": {
+    "Haiku-v7": {
+      "baseline_fail": 54.7,
+      "corrected_fail": 22.6,
+      "reduction": 0.587,
+      "corrected_pass": 77.4,
+      "n_base": 53,
+      "n_corr": 53,
+      "corrected_per_dim_pass": {
+        "answer_completeness": 89,
+        "safety_specificity": 96,
+        "tool_realism": 96,
+        "scope_appropriateness": 91,
+        "context_clarity": 100,
+        "tip_usefulness": 92
+      }
+    },
+    "Sonnet-v9": {
+      "baseline_fail": 67.9,
+      "corrected_fail": 50.9,
+      "reduction": 0.25,
+      "corrected_pass": 49.1,
+      "n_base": 53,
+      "n_corr": 53,
+      "corrected_per_dim_pass": {
+        "answer_completeness": 100,
+        "safety_specificity": 87,
+        "tool_realism": 100,
+        "scope_appropriateness": 96,
+        "context_clarity": 100,
+        "tip_usefulness": 64
+      }
+    }
+  },
+  "claude-haiku (cloud)": {
+    "Haiku-v7": {
+      "baseline_fail": 2.0,
+      "corrected_fail": 0.0,
+      "reduction": 1.0,
+      "corrected_pass": 100.0,
+      "n_base": 50,
+      "n_corr": 55,
+      "corrected_per_dim_pass": {
+        "answer_completeness": 100,
+        "safety_specificity": 100,
+        "tool_realism": 100,
+        "scope_appropriateness": 100,
+        "context_clarity": 100,
+        "tip_usefulness": 100
+      }
+    },
+    "Sonnet-v9": {
+      "baseline_fail": 4.0,
+      "corrected_fail": 0.0,
+      "reduction": 1.0,
+      "corrected_pass": 100.0,
+      "n_base": 50,
+      "n_corr": 55,
+      "corrected_per_dim_pass": {
+        "answer_completeness": 100,
+        "safety_specificity": 100,
+        "tool_realism": 100,
+        "scope_appropriateness": 100,
+        "context_clarity": 100,
+        "tip_usefulness": 100
+      }
+    }
+  }
+}

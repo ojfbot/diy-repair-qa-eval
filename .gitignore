@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
+
+# generated run artifacts (the curated dataset lives in data/*.jsonl, which IS tracked)
+data/runs/
+deliverable/
+
+# os
+.DS_Store
